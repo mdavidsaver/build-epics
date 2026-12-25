@@ -4,13 +4,13 @@ set -e -x
 #
 # Debian 12 packages to build
 # build-essential autoconf automake libreadline-dev libncurses-dev 
-# libpcre3-dev libxml2-dev libjpeg-dev libxext-dev re2c libgraphicsmagick++1-dev 
+# libpcre2-dev libxml2-dev libjpeg-dev libxext-dev re2c libgraphicsmagick++1-dev 
 # libaec-dev libhdf5-dev libjpeg-dev libnetcdf-dev libtiff-dev libz3-dev python-is-python3
 #
 # Required Debian packages to build
 #  build-essential autoconf automake
 #  libreadline6-dev libncurses5-dev perl
-#  libpcre3-dev libxml2-dev libjpeg-dev libxext-dev
+#  libpcre2-dev libxml2-dev libjpeg-dev libxext-dev
 #  re2c
 #  libgraphicsmagick++-dev libaec-dev libhdf5-dev libaec-devel libjpeg-dev libnetcdf-dev
 #  libtiff-dev libz-dev
@@ -54,7 +54,7 @@ cd "$BASEDIR"
 perl --version || die "Missing perl"
 g++ --version || die "Missing gcc/g++"
 type re2c || die "Need re2c for sncseq.  Missing PowerTools?"
-pkg-config --exists libpcre || die "Need libpcre headers for stream"
+pkg-config --exists libpcre2-posix || die "Need libpcre headers for stream"
 
 # git_module <name>
 git_module() {
@@ -238,7 +238,7 @@ do_module asyn
 do_module busy
 do_module sscan
 do_module calc
-do_module stream BUILD_PCRE=NO
+do_module stream
 do_module etherip
 do_module modbus
 do_module devsnmp

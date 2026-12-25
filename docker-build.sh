@@ -9,7 +9,7 @@ debian/*)
     PKG=apt-get
     apt-get update
     apt-get -y install git build-essential autoconf automake \
-        libreadline6-dev libncurses5-dev perl libpcre3-dev re2c python3-dev python3-nose libsnmp-dev \
+        libreadline6-dev libncurses5-dev perl libpcre2-dev re2c python3-dev python3-nose libsnmp-dev \
         python3-numpy cython3 libgraphicsmagick++-dev libhdf5-dev libjpeg-dev libnetcdf-dev libtiff-dev libz-dev \
         libtirpc-dev \
         python-is-python3 cmake
