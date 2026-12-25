@@ -8,9 +8,6 @@
 [submodule "caputlog"]
 	path = caputlog
 	url = https://github.com/epics-modules/caPutLog.git
-[submodule "recsync"]
-	path = recsync
-	url = https://github.com/ChannelFinder/recsync.git
 [submodule "autosave"]
 	path = autosave
 	url = https://github.com/epics-modules/autosave.git
@@ -57,3 +54,6 @@
 [submodule "linStat"]
 	path = linStat
 	url = https://github.com/mdavidsaver/linStat
+[submodule "reccaster"]
+	path = reccaster
+	url = https://github.com/ChannelFinder/reccaster

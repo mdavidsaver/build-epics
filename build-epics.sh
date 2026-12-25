@@ -83,7 +83,7 @@ git_module pvxs
 git_module pcas
 git_module ca-cagateway
 git_module caputlog
-git_module recsync
+git_module reccaster
 git_module autosave
 git_module calc
 git_module busy
@@ -137,8 +137,8 @@ cat <<EOF >autosave/configure/RELEASE
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >recsync/client/configure/RELEASE
-EPICS_BASE=\$(TOP)/../../epics-base
+cat <<EOF >reccaster/configure/RELEASE
+EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
 cat <<EOF >seq/configure/RELEASE
@@ -230,7 +230,7 @@ do_module pcas
 do_module ca-cagateway EMBEDDED_TOPS=
 do_module caputlog
 do_module autosave
-do_module recsync/client
+do_module reccaster
 do_module seq
 do_module iocstats
 do_module linStat
