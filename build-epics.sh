@@ -179,12 +179,14 @@ EOF
 cat <<EOF >sscan/configure/RELEASE.local
 SNCSEQ=\$(EPICS_BASE)/../seq
 EPICS_BASE=\$(TOP)/../epics-base
+undefine SUPPORT
 EOF
 
 cat <<EOF >calc/configure/RELEASE.local
 SSCAN=\$(EPICS_BASE)/../sscan
 SNCSEQ=\$(EPICS_BASE)/../seq
 EPICS_BASE=\$(TOP)/../epics-base
+undefine SUPPORT
 EOF
 
 cat <<EOF >stream/configure/RELEASE.local
@@ -193,6 +195,7 @@ SNCSEQ=\$(EPICS_BASE)/../seq
 CALC=\$(EPICS_BASE)/../calc
 ASYN=\$(EPICS_BASE)/../asyn
 EPICS_BASE=\$(TOP)/../epics-base
+undefine SUPPORT
 EOF
 
 cat <<EOF >devsnmp/configure/RELEASE
