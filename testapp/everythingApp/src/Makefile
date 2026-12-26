@@ -27,7 +27,7 @@ everything_LIBS += reccaster
 everything_LIBS += asyn
 everything_LIBS += autosave
 
-everything_SYS_LIBS += pcre
+#everything_SYS_LIBS += pcre
 
 # everything_registerRecordDeviceDriver.cpp derives from everything.dbd
 everything_SRCS += everything_registerRecordDeviceDriver.cpp
