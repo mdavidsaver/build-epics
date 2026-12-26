@@ -116,74 +116,78 @@ else
   rm -f asyn/configure/CONFIG_SITE.local
 fi
 
-cat <<EOF >pvxs/configure/RELEASE
+cat <<EOF >stream/configure/CONFIG_SITE.local
+undefine PCRE
+EOF
+
+cat <<EOF >pvxs/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >pcas/configure/RELEASE
+cat <<EOF >pcas/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >ca-cagateway/configure/RELEASE
+cat <<EOF >ca-cagateway/configure/RELEASE.local
 PCAS=\$(EPICS_BASE)/../pcas
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >caputlog/configure/RELEASE
+cat <<EOF >caputlog/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >autosave/configure/RELEASE
+cat <<EOF >autosave/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >reccaster/configure/RELEASE
+cat <<EOF >reccaster/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >seq/configure/RELEASE
+cat <<EOF >seq/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >iocstats/configure/RELEASE
+cat <<EOF >iocstats/configure/RELEASE.local
 SNCSEQ=\$(EPICS_BASE)/../seq
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >linStat/configure/RELEASE
+cat <<EOF >linStat/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >asyn/configure/RELEASE
+cat <<EOF >asyn/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >etherip/configure/RELEASE
+cat <<EOF >etherip/configure/RELEASE.local
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >busy/configure/RELEASE
+cat <<EOF >busy/configure/RELEASE.local
 ASYN=\$(EPICS_BASE)/../asyn
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >modbus/configure/RELEASE
+cat <<EOF >modbus/configure/RELEASE.local
 ASYN=\$(EPICS_BASE)/../asyn
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >sscan/configure/RELEASE
+cat <<EOF >sscan/configure/RELEASE.local
 SNCSEQ=\$(EPICS_BASE)/../seq
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >calc/configure/RELEASE
+cat <<EOF >calc/configure/RELEASE.local
 SSCAN=\$(EPICS_BASE)/../sscan
 SNCSEQ=\$(EPICS_BASE)/../seq
 EPICS_BASE=\$(TOP)/../epics-base
 EOF
 
-cat <<EOF >stream/configure/RELEASE
+cat <<EOF >stream/configure/RELEASE.local
 SSCAN=\$(EPICS_BASE)/../sscan
 SNCSEQ=\$(EPICS_BASE)/../seq
 CALC=\$(EPICS_BASE)/../calc
