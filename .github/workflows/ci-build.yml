@@ -44,9 +44,6 @@ jobs:
         include:
           - image: "debian:13"
             name: "debian13"
-
-          - image: "debian:12"
-            name: "debian12"
     steps:
       - uses: actions/checkout@v7
         with:
